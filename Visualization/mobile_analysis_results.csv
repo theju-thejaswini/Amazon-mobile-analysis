@@ -1,0 +1,6 @@
+product_name,brand,price,rating,reviews,product_url,scraped_date,price_category
+Samsung Galaxy M,Samsung,14999,4.2,1500,https://www.amazon.in/,2026-12-02,Mid-Range
+Redmi Note,Redmi,12999,4.1,1200,https://www.amazon.in/,2026-12-02,Budget
+Realme Narzo,Realme,11999,4.0,900,https://www.amazon.in/,2026-12-02,Budget
+iQOO Z Series,iQOO,16999,4.3,800,https://www.amazon.in/,2026-12-02,Premium
+Motorola G Series,Motorola,13999,4.1,700,https://www.amazon.in/,2026-12-02,Mid-Range

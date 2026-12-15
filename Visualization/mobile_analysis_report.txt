@@ -1,0 +1,23 @@
+
+MOBILE PRICE ANALYSIS REPORT
+Total Mobiles: 5
+Average Price: Rs. 14199.00
+Highest Price: Rs. 16999
+Lowest Price: Rs. 11999
+Average Rating: 4.14
+Highest Rated Mobile: iQOO Z Series
+Rating: 4.3
+Most Reviewed Mobile: Samsung Galaxy M
+Reviews: 1500
+BRAND-WISE PRODUCT COUNT
+brand
+Samsung     1
+Redmi       1
+Realme      1
+iQOO        1
+Motorola    1
+PRICE CATEGORY COUNT
+price_category
+Mid-Range    2
+Budget       2
+Premium      1
